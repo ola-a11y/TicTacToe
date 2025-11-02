@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Mystery+Quest&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>XO</title>
+</head>
+<body>
+    <h1 class="title">Tic Tac Toe</h1>
+    <div class="container">
+        <div class="win">
+            <div class="o-wins">(O) wins: <span id="o-count">0</span> times</div>
+            <div class="x-wins">(X) wins: <span id="x-count">0</span> times</div>
+        </div>
+        
+       
+   
+    <div class="start">
+        <h2>Who will Be First?</h2>
+        <div class="button">
+        <button class="chosse" id="playero">Player (o)</button>
+        <button class="chosse" id="playerx">Player (x)</button>
+    </div>
+    </div>
+
+     <div class="main">
+        <div class="border">
+            <div class="timer"></div>
+            <div class="turn-button">
+                <button class="o-turn">O Turn</button>
+                <button class="x-turn">X Turn</button>
+                <div class="showChange"></div>
+            </div>
+            <div class="btns">
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                <div class="btn"></div>
+                
+            </div>
+        </div>
+     </div>
+
+     <div class="winner">
+        <h2 class="winnerName"></h2>
+        <div class="button">
+            <button class="PlayAgain">Play Again</button>
+        </div>
+     </div>
+   </div>
+   <script src="main.js"></script>
+</body>
+</html>
